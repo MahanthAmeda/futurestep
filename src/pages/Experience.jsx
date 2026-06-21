@@ -13,7 +13,7 @@ export default function Experience() {
 
   function handleSave() {
     saveExperience(exp)
-    navigate('/')
+    navigate('/dashboard')
   }
 
   return (

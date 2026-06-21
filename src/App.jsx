@@ -5,6 +5,7 @@ import Profile from './pages/Profile'
 import CareerGoal from './pages/CareerGoal'
 import Skills from './pages/Skills'
 import Experience from './pages/Experience'
+import Dashboard from './pages/Dashboard'
 import NavBar from './components/NavBar'
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
             <Route path="/career-goal" element={<CareerGoal />} />
             <Route path="/skills" element={<Skills />} />
             <Route path="/experience" element={<Experience />} />
+            <Route path="/dashboard" element={<Dashboard />} />
           </Routes>
         </main>
       </div>

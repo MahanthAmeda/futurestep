@@ -11,6 +11,7 @@ export default function NavBar() {
           <Link to="/career-goal" className="text-sm text-gray-700 dark:text-gray-200 hover:underline">Career Goal</Link>
           <Link to="/skills" className="text-sm text-gray-700 dark:text-gray-200 hover:underline">Skills</Link>
           <Link to="/experience" className="text-sm text-gray-700 dark:text-gray-200 hover:underline">Experience</Link>
+          <Link to="/dashboard" className="text-sm text-gray-700 dark:text-gray-200 hover:underline">Dashboard</Link>
         </nav>
       </div>
     </header>
